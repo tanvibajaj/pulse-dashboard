@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-11-27T21:47:26.815008+00:00",
-  "marketStatus": "After Hours",
+  "lastUpdated": "2026-11-28T20:43:03.657099+00:00",
+  "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 21:40:01 GMT",
-      "summary": "Prime Minister Pedro S\u00e1nchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 18:01:05 GMT",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
     },
     {
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 18:00:40 GMT",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 16:53:20 GMT",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
     },
     {
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 18:42:50 GMT",
-      "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 10:34:58 GMT",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
     },
     {
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 20:06:31 GMT",
-      "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 11:35:34 GMT",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
     },
     {
-      "title": "Brazil pushes back on Macron calling its meat 'doped'",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 15:54:15 GMT",
-      "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products."
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 14:10:01 GMT",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
     }
   ],
   "cryptoAssets": [
@@ -43,59 +43,73 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 59774,
-      "change24h": -1.73215,
-      "marketCap": 1202518079166,
+      "price": 59230,
+      "change24h": -0.76012,
+      "marketCap": 1191528221540,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1664.51,
-      "change24h": -2.44312,
-      "marketCap": 203464939924,
+      "price": 1643.33,
+      "change24h": -1.27534,
+      "marketCap": 200894360806,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 13:55:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 13:28:00 +0000",
+      "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone."
+    },
+    {
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 10:31:00 +0000",
+      "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment."
+    },
+    {
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 07:43:00 +0000",
+      "summary": "The agreement is a milestone in Binance\u2019s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
+    },
     {
       "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Fri, 27 Nov 2026 21:15:29 +0000",
       "summary": "The addition comes as US spot investment products tracking Hyperliquid\u2019s native token reach $266.5 million in assets under management."
-    },
-    {
-      "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 19:23:00 +0000",
-      "summary": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn."
-    },
-    {
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 17:37:23 +0000",
-      "summary": "China has issued new regulations governing blockchain-based digital identities, setting rules for cross-platform verification and data privacy."
-    },
-    {
-      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 16:48:51 +0000",
-      "summary": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher."
-    },
-    {
-      "title": "What was Coinbase worth while Nasdaq was closed?",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 14:40:54 +0000",
-      "summary": "A Thanksgiving buyer paid 106.24 USDC per Coinbase share. Whether that looked like a holiday rally depended on when you\u2019d last checked the stock."
     }
   ],
   "aiNews": [
+    {
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models."
+    },
     {
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "source": "TechCrunch",
@@ -116,20 +130,6 @@
       "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "publishedAt": "Wed, 25 Nov 2026 22:44:32 +0000",
       "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "publishedAt": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-    },
-    {
-      "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "publishedAt": "Wed, 25 Nov 2026 19:54:57 +0000",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
     }
   ],
   "techMovers": [
@@ -169,7 +169,7 @@
       "changePercent": 3.2
     }
   ],
-  "fearGreedIndex": 12,
+  "fearGreedIndex": 10,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
@@ -241,6 +241,13 @@
       "event": "Non-Farm Payrolls",
       "importance": "high",
       "description": "Monthly jobs report - employment and wage data"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "08:30 ET",
+      "event": "CPI Inflation Data",
+      "importance": "high",
+      "description": "Consumer Price Index - key inflation measure"
     },
     {
       "date": "2026-12-16",
