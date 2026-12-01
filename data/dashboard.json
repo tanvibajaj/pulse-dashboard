@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-11-29T21:07:20.752549+00:00",
+  "lastUpdated": "2026-12-01T03:29:47.179448+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker ",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 14:47:03 GMT",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 01 Dec 2026 00:21:48 GMT",
+      "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others."
     },
     {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 23:14:55 GMT",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 15:46:43 GMT",
+      "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
     },
     {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "title": "What Spain's election means for Europe",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 02:17:31 GMT",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 19:23:04 GMT",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
     },
     {
-      "title": "Switzerland votes to ease strict arms export rules",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 14:09:46 GMT",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 17:12:42 GMT",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
     },
     {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families  ",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 17:36:28 GMT",
-      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 22:03:24 GMT",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
     }
   ],
   "cryptoAssets": [
@@ -43,211 +43,211 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 59884,
-      "change24h": 0.99794,
-      "marketCap": 1204656328457,
+      "price": 60292,
+      "change24h": -0.05573,
+      "marketCap": 1212789910894,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1653.32,
-      "change24h": 0.48501,
-      "marketCap": 202091902824,
+      "price": 1697.73,
+      "change24h": 1.66177,
+      "marketCap": 207550947185,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
+      "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 01 Dec 2026 00:37:27 +0000",
+      "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security. "
+    },
+    {
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 30 Nov 2026 23:54:05 +0000",
+      "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain."
+    },
+    {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 29 Nov 2026 13:22:00 +0000",
+      "publishedAt": "Mon, 30 Nov 2026 22:54:35 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "title": "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time?",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 29 Nov 2026 13:18:00 +0000",
-      "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers."
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 30 Nov 2026 22:42:35 +0000",
+      "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
     },
     {
-      "title": "AI agents can already move money \u2014 who is accountable when they get it wrong?",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 29 Nov 2026 11:30:00 +0000",
-      "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create."
-    },
-    {
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 29 Nov 2026 10:38:00 +0000",
-      "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%."
-    },
-    {
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 29 Nov 2026 07:55:00 +0000",
-      "summary": "Demand has \u200bincreased with the growth of AI companies, spurring massive investment in data centers."
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 30 Nov 2026 22:37:43 +0000",
+      "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended."
     }
   ],
   "aiNews": [
     {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "publishedAt": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "publishedAt": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
     },
     {
-      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work."
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "publishedAt": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. "
     },
     {
-      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
     },
     {
-      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "title": "Google backtracks on controversial AI training policy",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models."
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "publishedAt": "Mon, 30 Nov 2026 16:44:41 +0000",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "publishedAt": "Thu, 26 Nov 2026 20:03:54 +0000",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "publishedAt": "Mon, 30 Nov 2026 16:15:45 +0000",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
     }
   ],
   "techMovers": [
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "price": 400.0,
-      "change": 19.86,
-      "changePercent": 5.22
-    },
-    {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 424.54,
-      "change": 18.51,
-      "changePercent": 4.56
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com",
-      "price": 254.12,
-      "change": 9.69,
-      "changePercent": 3.96
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 312.34,
-      "change": 11.48,
-      "changePercent": 3.82
+      "ticker": "GOOG",
+      "name": "Alphabet Inc",
+      "price": 291.78,
+      "change": 19.34,
+      "changePercent": 7.1
     },
     {
       "ticker": "SNOW",
       "name": "Snowflake Inc",
-      "price": 276.29,
-      "change": 8.57,
-      "changePercent": 3.2
+      "price": 291.21,
+      "change": 14.92,
+      "changePercent": 5.4
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "price": 324.3,
+      "change": 11.96,
+      "changePercent": 3.83
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "price": 413.73,
+      "change": 13.73,
+      "changePercent": 3.43
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp",
+      "price": 110.44,
+      "change": 3.31,
+      "changePercent": 3.09
     }
   ],
-  "fearGreedIndex": 11,
+  "fearGreedIndex": 12,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 429.56,
-    "change": 5.17,
-    "changePercent": 1.22
+    "price": 428.75,
+    "change": -0.81,
+    "changePercent": -0.19
   },
   "sectors": [
     {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": 2.8
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": 2.11
-    },
-    {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": 1.99
+      "changePercent": 1.66
     },
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 1.84
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 1.6
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": 1.06
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 1.26
+      "changePercent": 0.89
     },
     {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": 1.15
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": 0.84
     },
     {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 0.64
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": 0.41
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.28
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": 0.27
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "changePercent": 0.28
+      "changePercent": -0.39
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -0.49
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -0.51
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -0.59
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -1.02
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -1.59
     }
   ],
   "economicCalendar": [
-    {
-      "date": "2026-12-04",
-      "time": "08:30 ET",
-      "event": "Non-Farm Payrolls",
-      "importance": "high",
-      "description": "Monthly jobs report - employment and wage data"
-    },
     {
       "date": "2026-12-12",
       "time": "08:30 ET",
       "event": "CPI Inflation Data",
       "importance": "high",
       "description": "Consumer Price Index - key inflation measure"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "08:30 ET",
+      "event": "Retail Sales",
+      "importance": "medium",
+      "description": "Monthly consumer spending data"
     },
     {
       "date": "2026-12-16",
