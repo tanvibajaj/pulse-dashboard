@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-01T03:29:47.179448+00:00",
-  "marketStatus": "Closed",
+  "lastUpdated": "2026-12-02T11:31:46.863562+00:00",
+  "marketStatus": "Pre-Market",
   "globalNews": [
     {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker ",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 00:21:48 GMT",
-      "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others."
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 09:37:40 GMT",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes \u2013 and was well known for promising to give most of it away."
     },
     {
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 15:46:43 GMT",
-      "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 00:23:36 GMT",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
     },
     {
-      "title": "What Spain's election means for Europe",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 19:23:04 GMT",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 10:18:44 GMT",
+      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
     },
     {
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "title": "China tested a new space-based weapon, Pentagon says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 17:12:42 GMT",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 11:10:28 GMT",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
     },
     {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families  ",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 22:03:24 GMT",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 05:04:02 GMT",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 60292,
-      "change24h": -0.05573,
-      "marketCap": 1212789910894,
+      "price": 59794,
+      "change24h": -2.40652,
+      "marketCap": 1203068703391,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1697.73,
-      "change24h": 1.66177,
-      "marketCap": 207550947185,
+      "price": 1673.23,
+      "change24h": -2.19753,
+      "marketCap": 204586965265,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 01 Dec 2026 00:37:27 +0000",
-      "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security. "
+      "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 02 Dec 2026 11:05:55 +0000",
+      "summary": "Bitcoin\u2019s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data."
     },
     {
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 30 Nov 2026 23:54:05 +0000",
-      "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain."
+      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 02 Dec 2026 10:32:23 +0000",
+      "summary": "The OCC plans to review Trump family-backed World Liberty Financial\u2019s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo."
+    },
+    {
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 02 Dec 2026 09:51:47 +0000",
+      "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin\u2019s existing rules, but users must submit transactions directly to a willing miner."
+    },
+    {
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 02 Dec 2026 08:32:09 +0000",
+      "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 30 Nov 2026 22:54:35 +0000",
+      "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time?",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 30 Nov 2026 22:42:35 +0000",
-      "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
-    },
-    {
-      "title": "Mercado Bitcoin restores more trading services after $49M hack",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 30 Nov 2026 22:37:43 +0000",
-      "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended."
     }
   ],
   "aiNews": [
     {
-      "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "publishedAt": "Mon, 30 Nov 2026 21:17:40 +0000",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "Tue, 01 Dec 2026 23:45:58 +0000",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
     },
     {
-      "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
+      "title": "You can now use Claude by talking to your Apple Watch",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "publishedAt": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. "
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "publishedAt": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands. "
     },
     {
-      "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "publishedAt": "Tue, 01 Dec 2026 21:31:12 +0000",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation. "
     },
     {
-      "title": "Google backtracks on controversial AI training policy",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "publishedAt": "Mon, 30 Nov 2026 16:44:41 +0000",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "publishedAt": "Tue, 01 Dec 2026 21:21:29 +0000",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
     },
     {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "title": "There\u2019s a lot of open-source robotics data all of a sudden",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "publishedAt": "Mon, 30 Nov 2026 16:15:45 +0000",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "publishedAt": "Tue, 01 Dec 2026 20:50:04 +0000",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
     }
   ],
   "techMovers": [
     {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc",
-      "price": 291.78,
-      "change": 19.34,
-      "changePercent": 7.1
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 463.7,
+      "change": 35.92,
+      "changePercent": 8.4
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake Inc",
-      "price": 291.21,
-      "change": 14.92,
-      "changePercent": 5.4
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 109.59,
+      "change": 5.68,
+      "changePercent": 5.47
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc",
-      "price": 324.3,
-      "change": 11.96,
-      "changePercent": 3.83
+      "price": 341.86,
+      "change": 17.56,
+      "changePercent": 5.41
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "price": 413.73,
-      "change": 13.73,
-      "changePercent": 3.43
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 299.72,
+      "change": 8.51,
+      "changePercent": 2.92
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corp",
-      "price": 110.44,
-      "change": 3.31,
-      "changePercent": 3.09
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 156.67,
+      "change": 4.12,
+      "changePercent": 2.7
     }
   ],
   "fearGreedIndex": 12,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 428.75,
-    "change": -0.81,
-    "changePercent": -0.19
+    "price": 424.97,
+    "change": -3.78,
+    "changePercent": -0.88
   },
   "sectors": [
     {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 1.66
-    },
-    {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": 1.06
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 0.89
+      "changePercent": 2.28
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": 0.84
+      "changePercent": 1.84
+    },
+    {
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": 1.49
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": 1.4
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": 0.27
+      "changePercent": 0.93
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "changePercent": -0.39
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": -0.49
+      "changePercent": 0.76
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "changePercent": -0.51
+      "changePercent": -0.05
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "changePercent": -0.59
+      "changePercent": -0.27
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": -1.02
+      "changePercent": -0.3
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": -1.59
+      "changePercent": -0.76
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -1.37
     }
   ],
   "economicCalendar": [
