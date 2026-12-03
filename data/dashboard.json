@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-02T11:31:46.863562+00:00",
-  "marketStatus": "Pre-Market",
+  "lastUpdated": "2026-12-03T15:34:00.005465+00:00",
+  "marketStatus": "Open",
   "globalNews": [
     {
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 09:37:40 GMT",
-      "summary": "Buffett was the world's seventh-richest man, according to Forbes \u2013 and was well known for promising to give most of it away."
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 14:55:41 GMT",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
     },
     {
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 00:23:36 GMT",
-      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 09:49:12 GMT",
+      "summary": "This year's El Ni\u00f1o is the strongest since records began in 1950, the UN's weather and climate agency says."
     },
     {
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 10:18:44 GMT",
-      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 15:10:27 GMT",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
     },
     {
-      "title": "China tested a new space-based weapon, Pentagon says",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 11:10:28 GMT",
-      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 07:16:28 GMT",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
     },
     {
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 05:04:02 GMT",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 13:51:18 GMT",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 59794,
-      "change24h": -2.40652,
-      "marketCap": 1203068703391,
+      "price": 53870,
+      "change24h": -9.43319,
+      "marketCap": 1082966233409,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1673.23,
-      "change24h": -2.19753,
-      "marketCap": 204586965265,
+      "price": 1599.34,
+      "change24h": -3.93335,
+      "marketCap": 195386679448,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 11:05:55 +0000",
-      "summary": "Bitcoin\u2019s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data."
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 14:19:39 +0000",
+      "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds."
     },
     {
-      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 10:32:23 +0000",
-      "summary": "The OCC plans to review Trump family-backed World Liberty Financial\u2019s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo."
-    },
-    {
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 09:51:47 +0000",
-      "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin\u2019s existing rules, but users must submit transactions directly to a willing miner."
-    },
-    {
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 08:32:09 +0000",
-      "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits."
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 13:46:01 +0000",
+      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 06:00:00 +0000",
+      "publishedAt": "Thu, 03 Dec 2026 13:15:52 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 12:02:13 +0000",
+      "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum\u2019s impact on algorithm security."
+    },
+    {
+      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 11:23:21 +0000",
+      "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
     }
   ],
   "aiNews": [
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "publishedAt": "Tue, 01 Dec 2026 23:45:58 +0000",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "publishedAt": "Thu, 03 Dec 2026 15:17:42 +0000",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "publishedAt": "Tue, 01 Dec 2026 23:25:16 +0000",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands. "
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "publishedAt": "Thu, 03 Dec 2026 14:20:33 +0000",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "publishedAt": "Tue, 01 Dec 2026 21:31:12 +0000",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation. "
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "publishedAt": "Thu, 03 Dec 2026 02:10:36 +0000",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
     },
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "publishedAt": "Tue, 01 Dec 2026 21:21:29 +0000",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "publishedAt": "Wed, 02 Dec 2026 20:46:53 +0000",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
     },
     {
-      "title": "There\u2019s a lot of open-source robotics data all of a sudden",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "publishedAt": "Tue, 01 Dec 2026 20:50:04 +0000",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "publishedAt": "Wed, 02 Dec 2026 19:29:16 +0000",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
     }
   ],
   "techMovers": [
     {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 463.7,
-      "change": 35.92,
-      "changePercent": 8.4
+      "ticker": "CRM",
+      "name": "Salesforce Inc",
+      "price": 172.96,
+      "change": -19.41,
+      "changePercent": -10.09
     },
     {
       "ticker": "COIN",
       "name": "Coinbase",
-      "price": 109.59,
-      "change": 5.68,
-      "changePercent": 5.47
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 341.86,
-      "change": 17.56,
-      "changePercent": 5.41
+      "price": 99.56,
+      "change": -8.54,
+      "changePercent": -7.9
     },
     {
       "ticker": "SNOW",
       "name": "Snowflake Inc",
-      "price": 299.72,
-      "change": 8.51,
-      "changePercent": 2.92
+      "price": 284.21,
+      "change": -14.54,
+      "changePercent": -4.87
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 156.67,
-      "change": 4.12,
-      "changePercent": 2.7
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 477.4,
+      "change": 19.65,
+      "changePercent": 4.29
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "price": 64.28,
+      "change": -1.85,
+      "changePercent": -2.8
     }
   ],
-  "fearGreedIndex": 12,
+  "fearGreedIndex": 13,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 424.97,
-    "change": -3.78,
-    "changePercent": -0.88
+    "price": 429.14,
+    "change": -3.97,
+    "changePercent": -0.92
   },
   "sectors": [
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": 2.28
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 1.84
-    },
-    {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 1.49
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 1.4
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": 0.93
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": 0.76
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": -0.05
+      "changePercent": 1.13
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "changePercent": -0.27
+      "changePercent": 1.01
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": 0.63
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": 0.44
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": -0.3
+      "changePercent": 0.19
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": -0.76
+      "changePercent": -0.04
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.66
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": -0.69
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "changePercent": -1.37
+      "changePercent": -0.76
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -1.51
+    },
+    {
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": -1.66
     }
   ],
   "economicCalendar": [
