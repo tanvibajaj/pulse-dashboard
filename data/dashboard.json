@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-04T21:20:29.076093+00:00",
-  "marketStatus": "After Hours",
+  "lastUpdated": "2026-12-05T21:06:22.813309+00:00",
+  "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "title": "US military executes Fort Hood attacker by firing squad",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 18:19:52 GMT",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 21:02:42 GMT",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 21:13:36 GMT",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:13:49 GMT",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family. "
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 10:04:08 GMT",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 19:02:19 GMT",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
     },
     {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 18:34:47 GMT",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     }
   ],
   "cryptoAssets": [
@@ -43,93 +43,93 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48400,
-      "change24h": -8.24565,
-      "marketCap": 972987565308,
+      "price": 43343,
+      "change24h": -10.64891,
+      "marketCap": 871610730751,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1522.86,
-      "change24h": -5.96859,
-      "marketCap": 186060868718,
+      "price": 1326.66,
+      "change24h": -13.23563,
+      "marketCap": 162134980755,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+      "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 20:39:45 +0000",
-      "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation\u2019s Nick Ducoff."
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 14:31:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 20:15:03 +0000",
-      "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears."
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 14:23:00 +0000",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
     },
     {
-      "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 19:52:10 +0000",
-      "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal."
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 10:23:00 +0000",
+      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
     },
     {
-      "title": "CFTC sets out public-interest test for prediction markets",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 17:48:49 +0000",
-      "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC."
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 07:46:00 +0000",
+      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
     },
     {
-      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 17:18:57 +0000",
-      "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high."
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 04 Dec 2026 22:46:06 +0000",
+      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
     }
   ],
   "aiNews": [
     {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "publishedAt": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. "
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
     },
     {
-      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "publishedAt": "Fri, 04 Dec 2026 18:52:15 +0000",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "title": "Jensen Huang does not recall",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "publishedAt": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "publishedAt": "Sat, 05 Dec 2026 16:45:11 +0000",
+      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
     },
     {
-      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "publishedAt": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publishedAt": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"\n"
     },
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "publishedAt": "Fri, 04 Dec 2026 00:14:12 +0000",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
     }
   ],
   "techMovers": [
@@ -169,19 +169,13 @@
       "changePercent": -6.22
     }
   ],
-  "fearGreedIndex": 6,
-  "visaStock": {
-    "ticker": "V",
-    "name": "Visa Inc",
-    "price": 430.97,
-    "change": 0.64,
-    "changePercent": 0.15
-  },
+  "fearGreedIndex": 9,
+  "visaStock": null,
   "sectors": [
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "changePercent": 1.56
+      "changePercent": 1.57
     },
     {
       "ticker": "XLRE",
@@ -201,12 +195,12 @@
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 0.11
+      "changePercent": 0.13
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "changePercent": -0.28
+      "changePercent": -0.27
     },
     {
       "ticker": "XLU",
@@ -231,7 +225,7 @@
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": -3.79
+      "changePercent": -3.76
     }
   ],
   "economicCalendar": [
