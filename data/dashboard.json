@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-05T21:06:22.813309+00:00",
+  "lastUpdated": "2026-12-06T21:03:18.872609+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 21:02:42 GMT",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 10:51:18 GMT",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 18:02:44 GMT",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
     },
     {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 10:04:08 GMT",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 16:45:33 GMT",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:46:13 GMT",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 16:45:42 GMT",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
     }
   ],
   "cryptoAssets": [
@@ -43,18 +43,18 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 43343,
-      "change24h": -10.64891,
-      "marketCap": 871610730751,
+      "price": 46735,
+      "change24h": 8.15095,
+      "marketCap": 940309730216,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1326.66,
-      "change24h": -13.23563,
-      "marketCap": 162134980755,
+      "price": 1450.57,
+      "change24h": 9.9003,
+      "marketCap": 177374555504,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
@@ -63,39 +63,53 @@
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 05 Dec 2026 14:31:00 +0000",
+      "publishedAt": "Sun, 06 Dec 2026 14:20:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 05 Dec 2026 14:23:00 +0000",
-      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 06 Dec 2026 14:08:00 +0000",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
     },
     {
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "title": "France\u2019s DeFi liability proposal could leave platforms paying",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 05 Dec 2026 10:23:00 +0000",
-      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 06 Dec 2026 14:00:00 +0000",
+      "summary": "France\u2019s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access."
     },
     {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 05 Dec 2026 07:46:00 +0000",
-      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 06 Dec 2026 10:40:00 +0000",
+      "summary": "Regulations went into effect last December to address concerns about children\u2019s health."
     },
     {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 22:46:06 +0000",
-      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.\n"
     }
   ],
   "aiNews": [
+    {
+      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
       "source": "TechCrunch",
@@ -116,20 +130,6 @@
       "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "publishedAt": "Sat, 05 Dec 2026 16:45:11 +0000",
       "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "publishedAt": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"\n"
-    },
-    {
-      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
     }
   ],
   "techMovers": [
@@ -169,8 +169,14 @@
       "changePercent": -6.22
     }
   ],
-  "fearGreedIndex": 9,
-  "visaStock": null,
+  "fearGreedIndex": 8,
+  "visaStock": {
+    "ticker": "V",
+    "name": "Visa Inc",
+    "price": 430.97,
+    "change": 0.64,
+    "changePercent": 0.15
+  },
   "sectors": [
     {
       "ticker": "XLV",
