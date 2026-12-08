@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-06T21:03:18.872609+00:00",
+  "lastUpdated": "2026-12-08T02:45:23.631846+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 10:51:18 GMT",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 15:21:07 GMT",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 18:02:44 GMT",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 13:10:26 GMT",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
     },
     {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 16:45:33 GMT",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 21:16:30 GMT",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
     },
     {
-      "title": "Hamas military chief killed in overnight Gaza strike",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 12:17:02 GMT",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 17:08:23 GMT",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
     },
     {
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 16:45:42 GMT",
-      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 20:04:54 GMT",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform. "
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46735,
-      "change24h": 8.15095,
-      "marketCap": 940309730216,
+      "price": 47203,
+      "change24h": 0.43644,
+      "marketCap": 950003649299,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1450.57,
-      "change24h": 9.9003,
-      "marketCap": 177374555504,
+      "price": 1437.56,
+      "change24h": -1.40354,
+      "marketCap": 175833867408,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Here\u2019s what happened in crypto today",
+      "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 06 Dec 2026 14:20:00 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 00:57:41 +0000",
+      "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. "
     },
     {
-      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 06 Dec 2026 14:08:00 +0000",
-      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
+      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 07 Dec 2026 22:18:21 +0000",
+      "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target."
     },
     {
-      "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+      "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 06 Dec 2026 14:00:00 +0000",
-      "summary": "France\u2019s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access."
+      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 07 Dec 2026 22:05:31 +0000",
+      "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits."
     },
     {
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 06 Dec 2026 10:40:00 +0000",
-      "summary": "Regulations went into effect last December to address concerns about children\u2019s health."
+      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 07 Dec 2026 21:21:48 +0000",
+      "summary": "Heavy ETF outflows and weak demand cloud Bitcoin\u2019s recovery as investors await the Fed\u2019s final interest rate decision of the year."
     },
     {
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 06 Dec 2026 07:40:00 +0000",
-      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.\n"
+      "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 07 Dec 2026 20:21:25 +0000",
+      "summary": "The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts."
     }
   ],
   "aiNews": [
     {
-      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. "
     },
     {
-      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "publishedAt": "Sun, 06 Dec 2026 16:32:36 +0000",
-      "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d"
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "publishedAt": "Mon, 07 Dec 2026 20:00:00 +0000",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
     },
     {
-      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
     },
     {
-      "title": "Jensen Huang does not recall",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "publishedAt": "Sat, 05 Dec 2026 16:45:11 +0000",
-      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "publishedAt": "Mon, 07 Dec 2026 14:09:15 +0000",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger. "
     }
   ],
   "techMovers": [
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corp",
-      "price": 97.52,
-      "change": -10.17,
-      "changePercent": -9.44
-    },
-    {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 451.14,
-      "change": -39.29,
-      "changePercent": -8.01
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 317.18,
-      "change": -26.9,
-      "changePercent": -7.82
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 138.81,
-      "change": -11.76,
-      "changePercent": -7.81
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "price": 368.12,
+      "change": -42.53,
+      "changePercent": -10.36
     },
     {
       "ticker": "COIN",
       "name": "Coinbase",
-      "price": 91.32,
-      "change": -6.06,
-      "changePercent": -6.22
+      "price": 98.55,
+      "change": 7.23,
+      "changePercent": 7.92
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 130.87,
+      "change": -7.94,
+      "changePercent": -5.72
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 428.69,
+      "change": -22.45,
+      "changePercent": -4.98
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "price": 650.6,
+      "change": 24.9,
+      "changePercent": 3.98
     }
   ],
-  "fearGreedIndex": 8,
+  "fearGreedIndex": 7,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 430.97,
-    "change": 0.64,
-    "changePercent": 0.15
+    "price": 433.56,
+    "change": 2.59,
+    "changePercent": 0.6
   },
   "sectors": [
     {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 1.57
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": 1.74
     },
     {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 1.07
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -0.02
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": 1.0
-    },
-    {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.75
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 0.13
+      "changePercent": -0.18
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "changePercent": -0.27
+      "changePercent": -0.35
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -0.38
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "changePercent": -0.54
+      "changePercent": -0.56
     },
     {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": -0.55
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": -0.67
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -1.65
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": -0.68
+      "changePercent": -2.18
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": -0.96
+      "changePercent": -2.19
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": -3.76
+      "changePercent": -2.23
     }
   ],
   "economicCalendar": [
