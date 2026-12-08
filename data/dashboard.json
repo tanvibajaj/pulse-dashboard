@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-08T02:45:23.631846+00:00",
-  "marketStatus": "Closed",
+  "lastUpdated": "2026-12-08T23:53:26.763091+00:00",
+  "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 15:21:07 GMT",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
     },
     {
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "title": "Far right takes power in German state for first time since World War Two",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 13:10:26 GMT",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 16:56:50 GMT",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
     },
     {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 21:16:30 GMT",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
     },
     {
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 17:08:23 GMT",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 19:15:56 GMT",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
     },
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 20:04:54 GMT",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform. "
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:18:43 GMT",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47203,
-      "change24h": 0.43644,
-      "marketCap": 950003649299,
+      "price": 47252,
+      "change24h": -0.47508,
+      "marketCap": 950878700483,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1437.56,
-      "change24h": -1.40354,
-      "marketCap": 175833867408,
+      "price": 1428.49,
+      "change24h": -1.32242,
+      "marketCap": 174674068927,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 08 Dec 2026 00:57:41 +0000",
-      "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. "
+      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 23:35:03 +0000",
+      "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing."
     },
     {
-      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 22:18:21 +0000",
-      "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target."
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 22:34:51 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 22:05:31 +0000",
-      "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits."
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 21:19:13 +0000",
+      "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin\u2019s downturn squeezes the industry."
     },
     {
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 21:21:48 +0000",
-      "summary": "Heavy ETF outflows and weak demand cloud Bitcoin\u2019s recovery as investors await the Fed\u2019s final interest rate decision of the year."
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 19:36:24 +0000",
+      "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether\u2019s gold-backed token in strategies supporting USDe."
     },
     {
-      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 20:21:25 +0000",
-      "summary": "The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts."
+      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 18:14:25 +0000",
+      "summary": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them."
     }
   ],
   "aiNews": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. "
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "publishedAt": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation "
     },
     {
-      "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "publishedAt": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "summary": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think th"
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "publishedAt": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "publishedAt": "Tue, 08 Dec 2026 20:08:46 +0000",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies. "
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. "
     },
     {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "publishedAt": "Mon, 07 Dec 2026 14:09:15 +0000",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger. "
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "publishedAt": "Tue, 08 Dec 2026 18:04:02 +0000",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
     }
   ],
   "techMovers": [
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "price": 368.12,
-      "change": -42.53,
-      "changePercent": -10.36
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 298.28,
+      "change": 15.75,
+      "changePercent": 5.57
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 98.55,
-      "change": 7.23,
-      "changePercent": 7.92
+      "ticker": "MSFT",
+      "name": "Microsoft Corp",
+      "price": 476.88,
+      "change": 18.31,
+      "changePercent": 3.99
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 130.87,
-      "change": -7.94,
-      "changePercent": -5.72
+      "ticker": "ORCL",
+      "name": "Oracle Corp",
+      "price": 97.18,
+      "change": 2.38,
+      "changePercent": 2.51
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "price": 62.38,
+      "change": -1.48,
+      "changePercent": -2.32
     },
     {
       "ticker": "AMD",
       "name": "AMD Inc",
-      "price": 428.69,
-      "change": -22.45,
-      "changePercent": -4.98
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "price": 650.6,
-      "change": 24.9,
-      "changePercent": 3.98
+      "price": 418.96,
+      "change": -9.73,
+      "changePercent": -2.27
     }
   ],
   "fearGreedIndex": 7,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 433.56,
-    "change": 2.59,
-    "changePercent": 0.6
+    "price": 437.47,
+    "change": 3.91,
+    "changePercent": 0.9
   },
   "sectors": [
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": 1.74
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": -0.02
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": -0.18
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": -0.35
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": -0.38
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": -0.56
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": -0.67
-    },
-    {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": -1.65
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": -2.18
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": -2.19
+      "changePercent": 1.69
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": -2.23
+      "changePercent": 1.48
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": 0.27
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": 0.21
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": -0.08
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.12
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -0.13
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -0.27
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -0.51
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": -1.0
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -1.14
     }
   ],
   "economicCalendar": [
