@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-10T03:53:57.778769+00:00",
+  "lastUpdated": "2026-12-11T06:22:02.952888+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 21:41:34 GMT",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 04:22:31 GMT",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump."
     },
     {
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 19:25:51 GMT",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia. "
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 00:12:22 GMT",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
     },
     {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 21:02:37 GMT",
-      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 03:11:04 GMT",
+      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "title": "Who is Time Person of The Year Dario Amodei?",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 12:49:43 GMT",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 04:44:15 GMT",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
     },
     {
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 19:29:10 GMT",
-      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 21:05:53 GMT",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48927,
-      "change24h": 3.68262,
-      "marketCap": 984567327765,
+      "price": 46517,
+      "change24h": -4.57208,
+      "marketCap": 936249509486,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1482.06,
-      "change24h": 4.65795,
-      "marketCap": 181237825575,
+      "price": 1439.92,
+      "change24h": -2.94289,
+      "marketCap": 176109962425,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 03:03:46 +0000",
-      "summary": "The legislation comes as Hong Kong\u2019s single-family office sector has grown 25% in two years to an estimated 3,384 firms."
-    },
-    {
-      "title": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 01:03:24 +0000",
-      "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states."
-    },
-    {
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 09 Dec 2026 23:10:25 +0000",
-      "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights."
-    },
-    {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 09 Dec 2026 22:26:52 +0000",
+      "publishedAt": "Fri, 11 Dec 2026 06:00:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 09 Dec 2026 22:23:37 +0000",
-      "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses."
+      "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 03:51:23 +0000",
+      "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed \u201cModel 7,\u201d after multiple instances of it concealing its actions."
+    },
+    {
+      "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 02:43:27 +0000",
+      "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. "
+    },
+    {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 00:55:47 +0000",
+      "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors\u2019 exposure to price swings in Bitcoin and Ether."
+    },
+    {
+      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 00:11:47 +0000",
+      "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied."
     }
   ],
   "aiNews": [
     {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "publishedAt": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "publishedAt": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
     },
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "publishedAt": "Thu, 10 Dec 2026 00:38:14 +0000",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "publishedAt": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
     },
     {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "publishedAt": "Wed, 09 Dec 2026 22:26:39 +0000",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. "
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "publishedAt": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
     },
     {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "publishedAt": "Wed, 09 Dec 2026 22:19:32 +0000",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "publishedAt": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
     },
     {
-      "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "publishedAt": "Wed, 09 Dec 2026 21:48:56 +0000",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year. "
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "publishedAt": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
     }
   ],
   "techMovers": [
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 107.39,
-      "change": 8.72,
-      "changePercent": 8.84
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce Inc",
-      "price": 174.77,
-      "change": -8.61,
-      "changePercent": -4.7
-    },
-    {
       "ticker": "AMD",
       "name": "AMD Inc",
-      "price": 437.85,
-      "change": 18.89,
-      "changePercent": 4.51
+      "price": 407.45,
+      "change": -30.4,
+      "changePercent": -6.94
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "price": 349.02,
-      "change": -15.68,
-      "changePercent": -4.3
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 100.59,
+      "change": -6.8,
+      "changePercent": -6.33
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corp",
-      "price": 457.89,
-      "change": -18.99,
-      "changePercent": -3.98
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 125.57,
+      "change": -7.25,
+      "changePercent": -5.46
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 279.39,
+      "change": -12.85,
+      "changePercent": -4.4
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc",
+      "price": 268.34,
+      "change": -10.25,
+      "changePercent": -3.68
     }
   ],
   "fearGreedIndex": 5,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 439.72,
-    "change": 2.25,
-    "changePercent": 0.51
+    "price": 430.51,
+    "change": -9.21,
+    "changePercent": -2.09
   },
   "sectors": [
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 1.27
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 1.09
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": 0.83
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 0.29
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 0.26
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": 0.0
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": -0.3
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -1.62
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": -0.38
+      "changePercent": -1.63
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": -1.64
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -1.88
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": -1.92
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": -0.41
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": -0.64
+      "changePercent": -2.01
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "changePercent": -0.7
+      "changePercent": -2.27
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -2.72
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": -3.63
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -3.92
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": -4.15
     }
   ],
   "economicCalendar": [
