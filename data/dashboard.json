@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-12T06:19:32.762022+00:00",
+  "lastUpdated": "2026-12-13T04:59:59.734460+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 06:02:14 GMT",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 02:09:38 GMT",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
     },
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 11 Dec 2026 22:21:56 GMT",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 11:33:13 GMT",
+      "summary": "A number of people are dead and hundreds injured, local officials say."
     },
     {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 01:25:30 GMT",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 19:36:43 GMT",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Bari\u010d near Belgrade."
     },
     {
-      "title": "Senate passes funding bill to avert US government shutdown",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US ",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 03:54:14 GMT",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 00:13:23 GMT",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
     },
     {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 11 Dec 2026 20:56:01 GMT",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 12 Dec 2026 22:59:55 GMT",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
     }
   ],
   "cryptoAssets": [
@@ -43,18 +43,18 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47518,
-      "change24h": 2.14893,
-      "marketCap": 956264216481,
+      "price": 48083,
+      "change24h": 1.07127,
+      "marketCap": 967640434994,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1459.62,
-      "change24h": 1.3598,
-      "marketCap": 178506576948,
+      "price": 1474.52,
+      "change24h": 1.01935,
+      "marketCap": 180332629269,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
@@ -63,8 +63,29 @@
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 11 Dec 2026 21:57:21 +0000",
+      "publishedAt": "Sat, 12 Dec 2026 13:19:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can\u2019t provide, he said."
+    },
+    {
+      "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 12 Dec 2026 09:13:00 +0000",
+      "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. "
+    },
+    {
+      "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 12 Dec 2026 06:44:00 +0000",
+      "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily."
     },
     {
       "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
@@ -72,30 +93,30 @@
       "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Fri, 11 Dec 2026 21:52:25 +0000",
       "summary": "Rep. Dina Titus is seeking to overturn the CFTC\u2019s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting."
-    },
-    {
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 11 Dec 2026 21:32:38 +0000",
-      "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments."
-    },
-    {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 11 Dec 2026 19:59:39 +0000",
-      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability."
-    },
-    {
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 11 Dec 2026 17:43:44 +0000",
-      "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August."
     }
   ],
   "aiNews": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publishedAt": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publishedAt": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publishedAt": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
     {
       "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
       "source": "TechCrunch",
@@ -109,27 +130,6 @@
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "publishedAt": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "summary": "U.S. officials are exploring \u201csoft nationalization\u201d of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley\u2019s most sough"
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "publishedAt": "Fri, 11 Dec 2026 15:59:27 +0000",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     }
   ],
   "techMovers": [
@@ -235,13 +235,6 @@
     }
   ],
   "economicCalendar": [
-    {
-      "date": "2026-12-12",
-      "time": "08:30 ET",
-      "event": "CPI Inflation Data",
-      "importance": "high",
-      "description": "Consumer Price Index - key inflation measure"
-    },
     {
       "date": "2026-12-15",
       "time": "08:30 ET",
