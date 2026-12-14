@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-13T04:59:59.734460+00:00",
+  "lastUpdated": "2026-12-14T04:05:45.534671+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "title": "Burnham will call out Putin if he joins G20 via video",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 02:09:38 GMT",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 01:18:38 GMT",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
     },
     {
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 11:33:13 GMT",
-      "summary": "A number of people are dead and hundreds injured, local officials say."
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 18:45:13 GMT",
+      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"."
     },
     {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 19:36:43 GMT",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Bari\u010d near Belgrade."
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 20:59:41 GMT",
+      "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US ",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 00:13:23 GMT",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 10:38:08 GMT",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes."
     },
     {
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 22:59:55 GMT",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 19:02:42 GMT",
+      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
     }
   ],
   "cryptoAssets": [
@@ -43,93 +43,93 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48083,
-      "change24h": 1.07127,
-      "marketCap": 967640434994,
+      "price": 47358,
+      "change24h": -1.16781,
+      "marketCap": 953045866769,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1474.52,
-      "change24h": 1.01935,
-      "marketCap": 180332629269,
+      "price": 1472.07,
+      "change24h": 0.11185,
+      "marketCap": 180033347855,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 14 Dec 2026 02:25:13 +0000",
+      "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
+    },
+    {
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 14 Dec 2026 00:02:43 +0000",
+      "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
+    },
+    {
+      "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 13 Dec 2026 23:16:27 +0000",
+      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin\u2019s most important contributors stressed the need for speed and P-521."
+    },
+    {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 13:19:00 +0000",
+      "publishedAt": "Sun, 13 Dec 2026 14:25:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000",
-      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can\u2019t provide, he said."
-    },
-    {
-      "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 09:13:00 +0000",
-      "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. "
-    },
-    {
-      "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 06:44:00 +0000",
-      "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily."
-    },
-    {
-      "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 11 Dec 2026 21:52:25 +0000",
-      "summary": "Rep. Dina Titus is seeking to overturn the CFTC\u2019s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting."
+      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 13 Dec 2026 12:15:00 +0000",
+      "summary": "\u201cFor the average citizen, online sports betting is inescapable,\u201d the report said."
     }
   ],
   "aiNews": [
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "publishedAt": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
+    {
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "publishedAt": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "publishedAt": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "publishedAt": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "publishedAt": "Sat, 12 Dec 2026 20:50:56 +0000",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "publishedAt": "Sat, 12 Dec 2026 18:00:00 +0000",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "publishedAt": "Sat, 12 Dec 2026 17:27:55 +0000",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November."
-    },
-    {
-      "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "publishedAt": "Sat, 12 Dec 2026 00:11:21 +0000",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
     }
   ],
   "techMovers": [
@@ -169,7 +169,7 @@
       "changePercent": 3.15
     }
   ],
-  "fearGreedIndex": 7,
+  "fearGreedIndex": 6,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
