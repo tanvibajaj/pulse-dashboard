@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-14T04:05:45.534671+00:00",
-  "marketStatus": "Closed",
+  "lastUpdated": "2026-12-15T10:30:53.662558+00:00",
+  "marketStatus": "Pre-Market",
   "globalNews": [
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 14 Dec 2026 01:18:38 GMT",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 15 Dec 2026 10:24:52 GMT",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
     },
     {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 18:45:13 GMT",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"."
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 15 Dec 2026 08:47:52 GMT",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
     },
     {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "title": "US signs trade deals with Vietnam and India at G20",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 20:59:41 GMT",
-      "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 15 Dec 2026 04:05:57 GMT",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
     },
     {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 10:38:08 GMT",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes."
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 15 Dec 2026 07:53:41 GMT",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday."
     },
     {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 19:02:42 GMT",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 23:27:58 GMT",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47358,
-      "change24h": -1.16781,
-      "marketCap": 953045866769,
+      "price": 45206,
+      "change24h": -3.45175,
+      "marketCap": 909735929099,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1472.07,
-      "change24h": 0.11185,
-      "marketCap": 180033347855,
+      "price": 1383.4,
+      "change24h": -4.89705,
+      "marketCap": 169197214800,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 14 Dec 2026 02:25:13 +0000",
-      "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
+      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 09:48:27 +0000",
+      "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged."
     },
     {
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 14 Dec 2026 00:02:43 +0000",
-      "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
-    },
-    {
-      "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 13 Dec 2026 23:16:27 +0000",
-      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin\u2019s most important contributors stressed the need for speed and P-521."
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 07:49:13 +0000",
+      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 13 Dec 2026 14:25:00 +0000",
+      "publishedAt": "Tue, 15 Dec 2026 05:43:28 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 13 Dec 2026 12:15:00 +0000",
-      "summary": "\u201cFor the average citizen, online sports betting is inescapable,\u201d the report said."
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 05:38:11 +0000",
+      "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards. "
+    },
+    {
+      "title": "US states sue to block CFTC\u2019s new prediction market rule",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 01:43:07 +0000",
+      "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets."
     }
   ],
   "aiNews": [
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "publishedAt": "Sun, 13 Dec 2026 21:51:05 +0000",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "publishedAt": "Tue, 15 Dec 2026 00:46:47 +0000",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
     },
     {
-      "title": "Claude users\u2019 biggest request is AI safety",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "publishedAt": "Sun, 13 Dec 2026 19:33:17 +0000",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "publishedAt": "Mon, 14 Dec 2026 20:41:52 +0000",
+      "summary": "Perplexity's pivot to enterprise AI is working."
     },
     {
-      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "publishedAt": "Sun, 13 Dec 2026 16:00:00 +0000",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "Mon, 14 Dec 2026 19:38:11 +0000",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
     },
     {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "publishedAt": "Sun, 13 Dec 2026 15:00:00 +0000",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "publishedAt": "Mon, 14 Dec 2026 19:32:28 +0000",
+      "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "publishedAt": "Sat, 12 Dec 2026 20:50:56 +0000",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "summary": "Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks."
     }
   ],
   "techMovers": [
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 350.8,
-      "change": 28.14,
-      "changePercent": 8.72
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 278.1,
+      "change": 13.1,
+      "changePercent": 4.94
     },
     {
       "ticker": "META",
       "name": "Meta Platforms",
-      "price": 687.34,
-      "change": 38.0,
-      "changePercent": 5.85
-    },
-    {
-      "ticker": "SNOW",
-      "name": "Snowflake Inc",
-      "price": 265.0,
-      "change": -14.39,
-      "changePercent": -5.15
+      "price": 659.14,
+      "change": -27.67,
+      "changePercent": -4.03
     },
     {
       "ticker": "NFLX",
       "name": "Netflix Inc",
-      "price": 61.89,
-      "change": 1.9,
-      "changePercent": 3.17
+      "price": 59.41,
+      "change": -2.48,
+      "changePercent": -4.01
     },
     {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 420.28,
-      "change": 12.83,
-      "changePercent": 3.15
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "price": 362.57,
+      "change": 13.4,
+      "changePercent": 3.84
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 123.62,
+      "change": -3.91,
+      "changePercent": -3.07
     }
   ],
-  "fearGreedIndex": 6,
+  "fearGreedIndex": 5,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 429.4,
-    "change": -1.11,
-    "changePercent": -0.26
+    "price": 428.69,
+    "change": -0.71,
+    "changePercent": -0.17
   },
   "sectors": [
     {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 1.32
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": 1.21
-    },
-    {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": 0.8
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 0.66
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 0.46
-    },
-    {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.22
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": -0.1
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": -0.66
+      "changePercent": 0.14
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": -0.7
+      "changePercent": -0.26
     },
     {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": -2.5
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -0.59
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": -0.84
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": -4.81
+      "changePercent": -0.92
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -1.2
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -1.52
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": -1.85
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": NaN
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -0.07
+    },
+    {
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": -1.92
     }
   ],
   "economicCalendar": [
