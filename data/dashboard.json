@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-16T06:18:32.345106+00:00",
-  "marketStatus": "Closed",
+  "lastUpdated": "2026-12-16T21:29:39.234979+00:00",
+  "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 05:53:15 GMT",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 20:46:34 GMT",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights."
     },
     {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 21:32:38 GMT",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 21:25:11 GMT",
+      "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her. "
     },
     {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 18:02:43 GMT",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 14:21:56 GMT",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
     },
     {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 17:02:38 GMT",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 19:26:16 GMT",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen. "
     }
   ],
   "cryptoAssets": [
@@ -43,153 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 44632,
-      "change24h": 0.84275,
-      "marketCap": 898232515391,
+      "price": 44003,
+      "change24h": -2.6944,
+      "marketCap": 885541836728,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1402.02,
-      "change24h": 2.18484,
-      "marketCap": 171531307898,
+      "price": 1352.08,
+      "change24h": -3.75694,
+      "marketCap": 165371331111,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Here\u2019s what happened in crypto today",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 05:54:59 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 16 Dec 2026 21:19:53 +0000",
+      "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume."
     },
     {
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 04:32:00 +0000",
-      "summary": "The crypto industry\u2019s push toward quantum resistance could also be shaped by what Relm\u2019s CEO calls the \u201cinvisible hand of progress\u201d \u2014 the availability of insurance coverage. "
+      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 16 Dec 2026 20:20:56 +0000",
+      "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday."
     },
     {
-      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 03:29:45 +0000",
-      "summary": "Turkish news agency \u0130hlas Haber Ajans\u0131 listed Sirer\u2019s X handle among accounts allegedly used by suspects to direct users to prediction markets."
+      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 16 Dec 2026 18:54:11 +0000",
+      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini\u2019s shares have fallen nearly 90% this year."
     },
     {
-      "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 01:55:33 +0000",
-      "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts."
+      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 16 Dec 2026 18:17:25 +0000",
+      "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation."
     },
     {
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 15 Dec 2026 22:02:20 +0000",
-      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks."
+      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 16 Dec 2026 16:24:15 +0000",
+      "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027."
     }
   ],
   "aiNews": [
     {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "publishedAt": "Wed, 16 Dec 2026 03:42:00 +0000",
-      "summary": "Muse app will be available only on iOS in India at launch"
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "publishedAt": "Wed, 16 Dec 2026 20:48:54 +0000",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new "
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "publishedAt": "Tue, 15 Dec 2026 23:48:41 +0000",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "Wed, 16 Dec 2026 20:40:00 +0000",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
     },
     {
-      "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+      "title": "Muse arrives on Meta AI glasses in the US",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "publishedAt": "Tue, 15 Dec 2026 23:35:00 +0000",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. "
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "publishedAt": "Wed, 16 Dec 2026 20:38:07 +0000",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "publishedAt": "Tue, 15 Dec 2026 21:34:10 +0000",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "publishedAt": "Wed, 16 Dec 2026 19:13:34 +0000",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion. "
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "publishedAt": "Tue, 15 Dec 2026 20:49:47 +0000",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "publishedAt": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings. "
     }
   ],
-  "techMovers": [],
+  "techMovers": [
+    {
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 454.45,
+      "change": 38.66,
+      "changePercent": 9.3
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 86.57,
+      "change": -3.73,
+      "changePercent": -4.13
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp",
+      "price": 112.42,
+      "change": 4.1,
+      "changePercent": 3.79
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 123.28,
+      "change": 4.06,
+      "changePercent": 3.41
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "price": 677.91,
+      "change": 20.19,
+      "changePercent": 3.07
+    }
+  ],
   "fearGreedIndex": 6,
-  "visaStock": null,
+  "visaStock": {
+    "ticker": "V",
+    "name": "Visa Inc",
+    "price": 418.96,
+    "change": 1.9,
+    "changePercent": 0.46
+  },
   "sectors": [
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": NaN
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": NaN
+      "changePercent": 2.98
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": NaN
+      "changePercent": 0.73
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": 0.64
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": 0.58
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": 0.57
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": 0.4
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": 0.26
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": 0.17
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -0.13
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -0.2
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.29
     }
   ],
   "economicCalendar": [],
