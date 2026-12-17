@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-16T21:29:39.234979+00:00",
-  "marketStatus": "After Hours",
+  "lastUpdated": "2026-12-17T18:11:32.820399+00:00",
+  "marketStatus": "Open",
   "globalNews": [
     {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 20:46:34 GMT",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights."
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 11:20:14 GMT",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 15:55:52 GMT",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\u201d."
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 21:25:11 GMT",
-      "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her. "
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 14:55:05 GMT",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\". "
     },
     {
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 14:21:56 GMT",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 14:03:48 GMT",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing. "
     },
     {
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 19:26:16 GMT",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen. "
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 15:54:00 GMT",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 44003,
-      "change24h": -2.6944,
-      "marketCap": 885541836728,
+      "price": 46274,
+      "change24h": 8.59633,
+      "marketCap": 931293197491,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1352.08,
-      "change24h": -3.75694,
-      "marketCap": 165371331111,
+      "price": 1488.62,
+      "change24h": 13.2576,
+      "marketCap": 182112437611,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 21:19:53 +0000",
-      "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume."
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 17:35:38 +0000",
+      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions."
     },
     {
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 20:20:56 +0000",
-      "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday."
+      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 17:12:06 +0000",
+      "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking."
     },
     {
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 18:54:11 +0000",
-      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini\u2019s shares have fallen nearly 90% this year."
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits."
     },
     {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 18:17:25 +0000",
-      "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation."
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 13:20:38 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 16:24:15 +0000",
-      "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027."
+      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 13:13:17 +0000",
+      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
     }
   ],
   "aiNews": [
     {
-      "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "publishedAt": "Wed, 16 Dec 2026 20:48:54 +0000",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new "
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "publishedAt": "Thu, 17 Dec 2026 18:09:35 +0000",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title": "Meta\u2019s Muse wants to be the voice of your app",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "publishedAt": "Wed, 16 Dec 2026 20:40:00 +0000",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "publishedAt": "Thu, 17 Dec 2026 18:00:31 +0000",
+      "summary": "The same model powering Muse's voice interactions is now available to developers."
     },
     {
-      "title": "Muse arrives on Meta AI glasses in the US",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "publishedAt": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "publishedAt": "Thu, 17 Dec 2026 18:00:08 +0000",
+      "summary": "Claude can also now live translate a conversation with another person"
     },
     {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "publishedAt": "Wed, 16 Dec 2026 19:13:34 +0000",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion. "
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "publishedAt": "Thu, 17 Dec 2026 17:42:57 +0000",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China. "
     },
     {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "publishedAt": "Wed, 16 Dec 2026 18:00:00 +0000",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings. "
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
     }
   ],
   "techMovers": [
     {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 454.45,
-      "change": 38.66,
-      "changePercent": 9.3
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 137.07,
+      "change": 13.79,
+      "changePercent": 11.19
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 86.57,
-      "change": -3.73,
-      "changePercent": -4.13
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 499.38,
+      "change": 44.93,
+      "changePercent": 9.89
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 112.42,
-      "change": 4.1,
-      "changePercent": 3.79
+      "price": 120.22,
+      "change": 7.8,
+      "changePercent": 6.94
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 123.28,
-      "change": 4.06,
-      "changePercent": 3.41
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 92.5,
+      "change": 5.93,
+      "changePercent": 6.85
     },
     {
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "price": 677.91,
-      "change": 20.19,
-      "changePercent": 3.07
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "price": 384.84,
+      "change": 24.16,
+      "changePercent": 6.7
     }
   ],
-  "fearGreedIndex": 6,
+  "fearGreedIndex": 8,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 418.96,
-    "change": 1.9,
-    "changePercent": 0.46
+    "price": 422.6,
+    "change": 3.64,
+    "changePercent": 0.87
   },
   "sectors": [
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": 2.98
-    },
-    {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 0.73
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": 0.64
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 0.58
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 0.57
+      "changePercent": 5.16
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 0.4
+      "changePercent": 2.48
     },
     {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.26
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": 2.1
     },
     {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": 0.17
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": 2.1
     },
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": -0.13
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": -0.2
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": 1.81
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": -0.29
+      "changePercent": 1.76
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": 1.27
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": 0.99
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": 0.9
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": 0.68
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": 0.17
     }
   ],
   "economicCalendar": [],
