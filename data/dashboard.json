@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-17T18:11:32.820399+00:00",
+  "lastUpdated": "2026-12-18T17:58:07.964288+00:00",
   "marketStatus": "Open",
   "globalNews": [
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 11:20:14 GMT",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 15:16:26 GMT",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 15:55:52 GMT",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\u201d."
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 12:49:23 GMT",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
     },
     {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "title": "German states back commission to assess possible ban on far-right AfD",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 14:55:05 GMT",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\". "
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 15:51:58 GMT",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
     },
     {
-      "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 14:03:48 GMT",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing. "
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 08:22:27 GMT",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
     },
     {
-      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 15:54:00 GMT",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46274,
-      "change24h": 8.59633,
-      "marketCap": 931293197491,
+      "price": 45686,
+      "change24h": -1.16791,
+      "marketCap": 919406418703,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1488.62,
-      "change24h": 13.2576,
-      "marketCap": 182112437611,
+      "price": 1495.62,
+      "change24h": 0.20556,
+      "marketCap": 182935953683,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 17:35:38 +0000",
-      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions."
-    },
-    {
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 17:12:06 +0000",
-      "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking."
-    },
-    {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits."
+      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 17:40:44 +0000",
+      "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 13:20:38 +0000",
+      "publishedAt": "Fri, 18 Dec 2026 14:43:56 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 13:13:17 +0000",
-      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
+      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 14:35:31 +0000",
+      "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval."
+    },
+    {
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 13:51:47 +0000",
+      "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
+    },
+    {
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:07 +0000",
+      "summary": "Liquidation revenue from December\u2019s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum."
     }
   ],
   "aiNews": [
     {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "title": "OpenAI adds live video chat to ChatGPT",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "publishedAt": "Thu, 17 Dec 2026 18:09:35 +0000",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     },
     {
-      "title": "Meta\u2019s Muse wants to be the voice of your app",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "publishedAt": "Thu, 17 Dec 2026 18:00:31 +0000",
-      "summary": "The same model powering Muse's voice interactions is now available to developers."
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publishedAt": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming."
     },
     {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "publishedAt": "Thu, 17 Dec 2026 18:00:08 +0000",
-      "summary": "Claude can also now live translate a conversation with another person"
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "publishedAt": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     },
     {
-      "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "publishedAt": "Thu, 17 Dec 2026 17:42:57 +0000",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China. "
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "publishedAt": "Thu, 17 Dec 2026 22:16:36 +0000",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Mercor acknowledges customers paused projects after security incident",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "publishedAt": "Thu, 17 Dec 2026 20:58:38 +0000",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
     }
   ],
   "techMovers": [
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 137.07,
-      "change": 13.79,
-      "changePercent": 11.19
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "price": 390.14,
+      "change": 14.11,
+      "changePercent": 3.75
     },
     {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 499.38,
-      "change": 44.93,
-      "changePercent": 9.89
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 295.29,
+      "change": 10.24,
+      "changePercent": 3.59
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corp",
-      "price": 120.22,
-      "change": 7.8,
-      "changePercent": 6.94
+      "ticker": "AAPL",
+      "name": "Apple Inc",
+      "price": 337.09,
+      "change": 8.36,
+      "changePercent": 2.54
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 92.5,
-      "change": 5.93,
-      "changePercent": 6.85
+      "ticker": "AMZN",
+      "name": "Amazon.com",
+      "price": 265.11,
+      "change": 5.68,
+      "changePercent": 2.19
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 384.84,
-      "change": 24.16,
-      "changePercent": 6.7
+      "ticker": "MSFT",
+      "name": "Microsoft Corp",
+      "price": 448.15,
+      "change": 8.95,
+      "changePercent": 2.04
     }
   ],
-  "fearGreedIndex": 8,
+  "fearGreedIndex": 10,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 422.6,
-    "change": 3.64,
-    "changePercent": 0.87
+    "price": 430.02,
+    "change": 6.38,
+    "changePercent": 1.5
   },
   "sectors": [
     {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": 5.16
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 2.48
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 2.1
-    },
-    {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": 2.1
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": 1.81
+      "changePercent": 2.28
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": 1.76
+      "changePercent": 2.16
     },
     {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": 1.27
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": 2.07
     },
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.99
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 0.9
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.68
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": 1.55
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": 0.17
+      "changePercent": 1.45
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": 1.43
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": 1.25
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": 0.88
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": 0.83
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": 0.63
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": 0.22
     }
   ],
   "economicCalendar": [],
