@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-20T17:35:39.061000+00:00",
-  "marketStatus": "Closed",
+  "lastUpdated": "2026-12-21T21:25:24.187110+00:00",
+  "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 15:59:49 GMT",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 18:35:49 GMT",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks. "
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title": "China vows measures against US laws to restrict AI chip exports",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 15:50:30 GMT",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 15:54:41 GMT",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 11:14:22 GMT",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 17:59:27 GMT",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
     },
     {
-      "title": "Serbia seeks international help to investigate factory explosion ",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 02:00:53 GMT",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 18:58:37 GMT",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
     },
     {
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "title": "Four Seasons singer Frankie Valli dies aged 92 ",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 13:11:23 GMT",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 21 Dec 2026 13:26:08 GMT",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46772,
-      "change24h": 0.32437,
-      "marketCap": 941258854214,
+      "price": 44893,
+      "change24h": -3.78673,
+      "marketCap": 903428212224,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1549.03,
-      "change24h": 1.05152,
-      "marketCap": 189478058382,
+      "price": 1475.79,
+      "change24h": -4.73774,
+      "marketCap": 180502647927,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "How the fight against financial crime is helping criminals",
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 14:00:00 +0000",
-      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk."
+      "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 21:00:29 +0000",
+      "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments."
     },
     {
-      "title": "Here\u2019s what happened in crypto today",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 12:15:00 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 20:38:35 +0000",
+      "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients."
     },
     {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 11:53:00 +0000",
-      "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029."
+      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 19:25:26 +0000",
+      "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
     },
     {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 09:05:00 +0000",
-      "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year"
+      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 18:26:41 +0000",
+      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH\u2019s price since June 2025."
     },
     {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 07:43:00 +0000",
-      "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea."
+      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 17:42:56 +0000",
+      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
     }
   ],
   "aiNews": [
     {
-      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "publishedAt": "Sun, 20 Dec 2026 17:26:34 +0000",
-      "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry."
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "publishedAt": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
     },
     {
-      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "publishedAt": "Sun, 20 Dec 2026 16:10:00 +0000",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "publishedAt": "Mon, 21 Dec 2026 19:30:00 +0000",
+      "summary": "Pricing will remain the same for both models."
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "publishedAt": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "publishedAt": "Mon, 21 Dec 2026 18:13:37 +0000",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "publishedAt": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "publishedAt": "Mon, 21 Dec 2026 18:05:35 +0000",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. "
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "publishedAt": "Fri, 18 Dec 2026 23:43:27 +0000",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "publishedAt": "Mon, 21 Dec 2026 17:42:29 +0000",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
     }
   ],
   "techMovers": [
     {
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "price": 393.33,
-      "change": 17.3,
-      "changePercent": 4.6
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 96.83,
+      "change": 3.16,
+      "changePercent": 3.37
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake Inc",
-      "price": 294.88,
-      "change": 9.83,
-      "changePercent": 3.45
+      "ticker": "GOOG",
+      "name": "Alphabet Inc",
+      "price": 285.87,
+      "change": 7.26,
+      "changePercent": 2.61
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corp",
-      "price": 452.15,
-      "change": 12.95,
-      "changePercent": 2.95
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc",
-      "price": 337.76,
-      "change": 9.03,
-      "changePercent": 2.75
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 141.22,
-      "change": 3.45,
+      "ticker": "NFLX",
+      "name": "Netflix Inc",
+      "price": 63.07,
+      "change": 1.54,
       "changePercent": 2.5
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "price": 399.79,
+      "change": 8.74,
+      "changePercent": 2.24
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com",
+      "price": 269.62,
+      "change": 5.24,
+      "changePercent": 1.98
     }
   ],
-  "fearGreedIndex": 13,
+  "fearGreedIndex": 14,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 428.21,
-    "change": 4.57,
-    "changePercent": 1.08
+    "price": 432.7,
+    "change": 4.49,
+    "changePercent": 1.05
   },
   "sectors": [
     {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": NaN
+    },
+    {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": 2.58
+      "changePercent": 1.09
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 2.32
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": 2.0
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": 1.69
+      "changePercent": 0.82
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": 1.43
+      "changePercent": 0.46
     },
     {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": 1.27
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": 0.18
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "changePercent": 1.22
+      "changePercent": 0.05
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.14
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "changePercent": 1.01
+      "changePercent": -0.22
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "changePercent": 0.59
+      "changePercent": -0.3
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": 0.2
+      "changePercent": -0.81
     },
     {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.13
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -2.11
     }
   ],
   "economicCalendar": [],
