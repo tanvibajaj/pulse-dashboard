@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-22T19:47:41.096023+00:00",
+  "lastUpdated": "2026-12-23T19:26:44.146574+00:00",
   "marketStatus": "Open",
   "globalNews": [
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 15:18:27 GMT",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 23 Dec 2026 18:43:15 GMT",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
     },
     {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 17:58:06 GMT",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot. \n\n"
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 12:57:35 GMT",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 23 Dec 2026 16:56:28 GMT",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
     },
     {
-      "title": "China and EU criticise US move to restrict AI chip exports",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 23 Dec 2026 12:36:17 GMT",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 14:07:48 GMT",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 23 Dec 2026 08:03:46 GMT",
+      "summary": "As former governor of the National Bank of Serbia, Dejan \u0160o\u0161ki\u0107 is one of very few from the Student List with experience of running a major state institution."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 45268,
-      "change24h": 0.99389,
-      "marketCap": 910982038418,
+      "price": 46996,
+      "change24h": 3.99042,
+      "marketCap": 945757258906,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1477.19,
-      "change24h": -0.0542,
-      "marketCap": 180697774921,
+      "price": 1513.27,
+      "change24h": 2.81992,
+      "marketCap": 185116549382,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 19:22:24 +0000",
-      "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
+      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 19:00:13 +0000",
+      "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
     },
     {
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 19:09:44 +0000",
-      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements."
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 18:08:28 +0000",
+      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits."
     },
     {
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 17:15:35 +0000",
-      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 17:40:18 +0000",
+      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
     },
     {
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 14:04:58 +0000",
-      "summary": "Circle\u2019s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform."
+      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 17:14:51 +0000",
+      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act\u2019s January implementation."
     },
     {
-      "title": "Here\u2019s what happened in crypto today",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 13:37:09 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 12:54:54 +0000",
+      "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
     }
   ],
   "aiNews": [
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. "
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "publishedAt": "Tue, 22 Dec 2026 20:43:51 +0000",
+      "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
+    },
     {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "publishedAt": "Tue, 22 Dec 2026 16:41:50 +0000",
       "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "publishedAt": "Tue, 22 Dec 2026 15:45:15 +0000",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "publishedAt": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "publishedAt": "Tue, 22 Dec 2026 13:33:18 +0000",
-      "summary": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut."
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "publishedAt": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
     }
   ],
   "techMovers": [
     {
       "ticker": "AMD",
       "name": "AMD Inc",
-      "price": 471.95,
-      "change": -32.99,
-      "changePercent": -6.53
+      "price": 477.81,
+      "change": -27.13,
+      "changePercent": -5.37
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 135.34,
-      "change": -6.1,
-      "changePercent": -4.31
+      "ticker": "NFLX",
+      "name": "Netflix Inc",
+      "price": 64.5,
+      "change": 1.43,
+      "changePercent": 2.27
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 117.48,
-      "change": -3.5,
-      "changePercent": -2.89
+      "price": 118.28,
+      "change": -2.7,
+      "changePercent": -2.23
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 94.04,
-      "change": -2.79,
-      "changePercent": -2.88
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 138.6,
+      "change": -2.84,
+      "changePercent": -2.0
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 388.34,
-      "change": -11.45,
-      "changePercent": -2.86
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "price": 61.35,
+      "change": 0.94,
+      "changePercent": 1.55
     }
   ],
-  "fearGreedIndex": 12,
+  "fearGreedIndex": 10,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 436.76,
-    "change": 4.06,
-    "changePercent": 0.94
+    "price": 440.77,
+    "change": 8.07,
+    "changePercent": 1.86
   },
   "sectors": [
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 1.57
-    },
-    {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 0.7
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": 0.57
+      "changePercent": 1.82
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": 0.43
+      "changePercent": 1.41
     },
     {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": 0.27
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.25
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": 0.24
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": 1.19
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "changePercent": 0.23
+      "changePercent": 1.1
     },
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.08
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": 1.05
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": 0.97
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": 0.96
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": -0.37
+      "changePercent": 0.77
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": 0.71
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": 0.52
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": -2.48
+      "changePercent": -1.67
     }
   ],
   "economicCalendar": [],
