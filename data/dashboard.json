@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-23T19:26:44.146574+00:00",
+  "lastUpdated": "2026-12-24T19:21:50.632380+00:00",
   "marketStatus": "Open",
   "globalNews": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 18:43:15 GMT",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 17:14:35 GMT",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 16:02:19 GMT",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 12:52:12 GMT",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. "
     },
     {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 16:56:28 GMT",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 15:31:12 GMT",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further. "
     },
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 12:36:17 GMT",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 16:58:08 GMT",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 08:03:46 GMT",
-      "summary": "As former governor of the National Bank of Serbia, Dejan \u0160o\u0161ki\u0107 is one of very few from the Student List with experience of running a major state institution."
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     }
   ],
   "cryptoAssets": [
@@ -43,185 +43,185 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46996,
-      "change24h": 3.99042,
-      "marketCap": 945757258906,
+      "price": 48401,
+      "change24h": 3.00818,
+      "marketCap": 974033027898,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1513.27,
-      "change24h": 2.81992,
-      "marketCap": 185116549382,
+      "price": 1536.47,
+      "change24h": 1.54161,
+      "marketCap": 187995230718,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 19:00:13 +0000",
-      "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
     },
     {
-      "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 18:08:28 +0000",
-      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits."
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 17:31:54 +0000",
+      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
     },
     {
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 17:40:18 +0000",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 16:26:00 +0000",
+      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
     },
     {
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 17:14:51 +0000",
-      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act\u2019s January implementation."
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 13:25:01 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 12:54:54 +0000",
-      "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 12:24:16 +0000",
+      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
     }
   ],
   "aiNews": [
+    {
+      "title": "Why tech made us feel insane this year",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. "
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em"
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "publishedAt": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
-    },
-    {
-      "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "publishedAt": "Tue, 22 Dec 2026 21:13:30 +0000",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. "
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publishedAt": "Tue, 22 Dec 2026 20:43:51 +0000",
-      "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "publishedAt": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publishedAt": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
     }
   ],
   "techMovers": [
     {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 477.81,
-      "change": -27.13,
-      "changePercent": -5.37
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc",
-      "price": 64.5,
-      "change": 1.43,
-      "changePercent": 2.27
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 101.72,
+      "change": 3.49,
+      "changePercent": 3.55
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 118.28,
-      "change": -2.7,
-      "changePercent": -2.23
+      "price": 120.04,
+      "change": 2.22,
+      "changePercent": 1.88
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 138.6,
-      "change": -2.84,
-      "changePercent": -2.0
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 298.45,
+      "change": 5.5,
+      "changePercent": 1.88
     },
     {
-      "ticker": "UBER",
-      "name": "Uber Technologies",
-      "price": 61.35,
-      "change": 0.94,
-      "changePercent": 1.55
+      "ticker": "CRM",
+      "name": "Salesforce Inc",
+      "price": 156.67,
+      "change": 2.87,
+      "changePercent": 1.87
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp",
+      "price": 466.63,
+      "change": 6.42,
+      "changePercent": 1.4
     }
   ],
-  "fearGreedIndex": 10,
+  "fearGreedIndex": 13,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 440.77,
-    "change": 8.07,
-    "changePercent": 1.86
+    "price": 447.41,
+    "change": 6.65,
+    "changePercent": 1.51
   },
   "sectors": [
     {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 1.82
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": 1.21
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": 1.41
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
       "changePercent": 1.19
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": 1.1
-    },
-    {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 1.05
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.97
     },
     {
       "ticker": "XLF",
       "name": "Financials",
+      "changePercent": 1.04
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
       "changePercent": 0.96
     },
     {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 0.77
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": 0.88
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "changePercent": 0.71
+      "changePercent": 0.85
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": 0.78
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": 0.72
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": 0.65
     },
     {
       "ticker": "XLY",
@@ -231,7 +231,7 @@
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": -1.67
+      "changePercent": 0.45
     }
   ],
   "economicCalendar": [],
