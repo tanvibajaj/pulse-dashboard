@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-26T17:54:41.532570+00:00",
+  "lastUpdated": "2026-12-27T18:19:58.741936+00:00",
   "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 13:05:14 GMT",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 17:51:10 GMT",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 08:33:11 GMT",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 15:19:58 GMT",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 13:34:38 GMT",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
     },
     {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return. "
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 18:18:37 GMT",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation."
     },
     {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 12:10:29 GMT",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
     }
   ],
   "cryptoAssets": [
@@ -43,59 +43,80 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49331,
-      "change24h": -0.08906,
-      "marketCap": 992747474185,
+      "price": 50233,
+      "change24h": 1.37832,
+      "marketCap": 1011221236232,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1576.62,
-      "change24h": 0.4638,
-      "marketCap": 192880302099,
+      "price": 1609.26,
+      "change24h": 1.65344,
+      "marketCap": 196930928528,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
+    {
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 27 Dec 2026 18:00:00 +0000",
+      "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+    },
+    {
+      "title": "The West is building walls. Build your plan B first",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 27 Dec 2026 14:00:00 +0000",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
+    },
+    {
+      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
+    },
+    {
+      "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+    },
     {
       "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Sat, 26 Dec 2026 12:00:00 +0000",
       "summary": "ESMA\u2019s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 25 Dec 2026 21:50:46 +0000",
-      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 25 Dec 2026 18:00:00 +0000",
-      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 25 Dec 2026 16:04:58 +0000",
-      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 25 Dec 2026 13:33:38 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     }
   ],
   "aiNews": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region."
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publishedAt": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "source": "TechCrunch",
@@ -109,27 +130,6 @@
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "publishedAt": "Thu, 24 Dec 2026 22:32:42 +0000",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. "
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "publishedAt": "Wed, 23 Dec 2026 22:19:38 +0000",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
     }
   ],
   "techMovers": [
@@ -169,7 +169,7 @@
       "changePercent": 1.4
     }
   ],
-  "fearGreedIndex": 15,
+  "fearGreedIndex": 16,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
