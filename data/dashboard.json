@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-27T18:19:58.741936+00:00",
-  "marketStatus": "Closed",
+  "lastUpdated": "2026-12-28T23:10:35.441771+00:00",
+  "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 17:51:10 GMT",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 28 Dec 2026 10:58:53 GMT",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     },
     {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 08:33:11 GMT",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 28 Dec 2026 08:29:23 GMT",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. "
     },
     {
-      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 13:34:38 GMT",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
     },
     {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 18:18:37 GMT",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation."
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year. "
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "title": "Serbia's student-led movement declares victory in presidential election",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 15:37:15 GMT",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 50233,
-      "change24h": 1.37832,
-      "marketCap": 1011221236232,
+      "price": 48625,
+      "change24h": -1.30184,
+      "marketCap": 978540497319,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1609.26,
-      "change24h": 1.65344,
-      "marketCap": 196930928528,
+      "price": 1557.98,
+      "change24h": -1.29573,
+      "marketCap": 190609859727,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "The $10B question: Where is crypto safe after 2026?",
+      "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 27 Dec 2026 18:00:00 +0000",
-      "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 21:59:07 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "The West is building walls. Build your plan B first",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 27 Dec 2026 14:00:00 +0000",
-      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "summary": "Malicious clones of Bitget Wallet\u2019s AI agent tools were uploaded on Christmas Day, targeting users\u2019 private keys and attempting to redirect crypto transfers."
     },
     {
-      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "summary": "The contribution could reduce Aave\u2019s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
     },
     {
-      "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 26 Dec 2026 18:00:00 +0000",
-      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 19:40:06 +0000",
+      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
     },
     {
-      "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 26 Dec 2026 12:00:00 +0000",
-      "summary": "ESMA\u2019s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 19:17:10 +0000",
+      "summary": "Central bank buying and ETF inflows have cushioned gold\u2019s decline, while US spot Bitcoin ETFs face their first year of net outflows."
     }
   ],
   "aiNews": [
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region."
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title": "Can a word-guessing game keep AI under control?",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "publishedAt": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publishedAt": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "publishedAt": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "publishedAt": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i"
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publishedAt": "Sun, 27 Dec 2026 22:15:00 +0000",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\""
     },
     {
-      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "publishedAt": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publishedAt": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
     }
   ],
   "techMovers": [
     {
       "ticker": "COIN",
       "name": "Coinbase",
-      "price": 101.72,
-      "change": 3.49,
-      "changePercent": 3.55
+      "price": 98.08,
+      "change": -3.64,
+      "changePercent": -3.58
     },
     {
-      "ticker": "SNOW",
-      "name": "Snowflake Inc",
-      "price": 298.45,
-      "change": 5.5,
-      "changePercent": 1.88
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "price": 385.83,
+      "change": -7.69,
+      "changePercent": -1.95
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 120.04,
-      "change": 2.22,
-      "changePercent": 1.88
+      "price": 117.71,
+      "change": -2.33,
+      "changePercent": -1.94
     },
     {
-      "ticker": "CRM",
-      "name": "Salesforce Inc",
-      "price": 156.67,
-      "change": 2.87,
-      "changePercent": 1.87
+      "ticker": "NFLX",
+      "name": "Netflix Inc",
+      "price": 64.6,
+      "change": -0.99,
+      "changePercent": -1.51
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corp",
-      "price": 466.63,
-      "change": 6.42,
-      "changePercent": 1.4
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "price": 404.12,
+      "change": 5.74,
+      "changePercent": 1.44
     }
   ],
-  "fearGreedIndex": 16,
+  "fearGreedIndex": 13,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 447.41,
-    "change": 6.65,
-    "changePercent": 1.51
+    "price": 447.08,
+    "change": -0.33,
+    "changePercent": -0.07
   },
   "sectors": [
     {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "changePercent": 1.21
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 1.19
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": 1.04
-    },
-    {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": 0.96
-    },
-    {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 0.88
-    },
-    {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.85
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": 0.78
+      "changePercent": 0.35
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": 0.72
+      "changePercent": 0.31
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": 0.28
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": 0.02
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": 0.65
+      "changePercent": 0.0
     },
     {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": 0.52
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -0.07
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": 0.45
+      "changePercent": -0.13
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": -0.14
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -0.21
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.42
+    },
+    {
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "changePercent": -0.87
     }
   ],
   "economicCalendar": [
