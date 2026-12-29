@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-28T23:10:35.441771+00:00",
+  "lastUpdated": "2026-12-29T20:36:17.613206+00:00",
   "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 10:58:53 GMT",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 19:53:33 GMT",
+      "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike."
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
+      "title": "US strike on Havana in maps and images",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 08:29:23 GMT",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. "
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 13:34:52 GMT",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed."
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "title": "One dead and five injured after California Sikh temple shooting",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year. "
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 14:27:41 GMT",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
     },
     {
-      "title": "Serbia's student-led movement declares victory in presidential election",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT",
-      "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 17:54:00 GMT",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
     }
   ],
   "cryptoAssets": [
@@ -43,59 +43,73 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48625,
-      "change24h": -1.30184,
-      "marketCap": 978540497319,
+      "price": 47894,
+      "change24h": -1.41237,
+      "marketCap": 963847335955,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1557.98,
-      "change24h": -1.29573,
-      "marketCap": 190609859727,
+      "price": 1533.2,
+      "change24h": -1.1249,
+      "marketCap": 187581918488,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Here\u2019s what happened in crypto today",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 28 Dec 2026 21:59:07 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 29 Dec 2026 19:07:10 +0000",
+      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations."
     },
     {
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 28 Dec 2026 21:14:45 +0000",
-      "summary": "Malicious clones of Bitget Wallet\u2019s AI agent tools were uploaded on Christmas Day, targeting users\u2019 private keys and attempting to redirect crypto transfers."
+      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 29 Dec 2026 17:41:49 +0000",
+      "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order."
     },
     {
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 28 Dec 2026 20:56:12 +0000",
-      "summary": "The contribution could reduce Aave\u2019s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 29 Dec 2026 16:52:31 +0000",
+      "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher."
     },
     {
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 28 Dec 2026 19:40:06 +0000",
-      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features."
     },
     {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 28 Dec 2026 19:17:10 +0000",
-      "summary": "Central bank buying and ETF inflows have cushioned gold\u2019s decline, while US spot Bitcoin ETFs face their first year of net outflows."
+      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 29 Dec 2026 13:46:45 +0000",
+      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin."
     }
   ],
   "aiNews": [
+    {
+      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publishedAt": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place"
+    },
     {
       "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
       "source": "TechCrunch",
@@ -116,122 +130,108 @@
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000",
       "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "publishedAt": "Sun, 27 Dec 2026 22:15:00 +0000",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\""
-    },
-    {
-      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "publishedAt": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
     }
   ],
   "techMovers": [
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 98.08,
-      "change": -3.64,
-      "changePercent": -3.58
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "price": 385.83,
-      "change": -7.69,
-      "changePercent": -1.95
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corp",
-      "price": 117.71,
-      "change": -2.33,
-      "changePercent": -1.94
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "price": 59.08,
+      "change": -1.78,
+      "changePercent": -2.93
     },
     {
       "ticker": "NFLX",
       "name": "Netflix Inc",
-      "price": 64.6,
-      "change": -0.99,
-      "changePercent": -1.51
+      "price": 63.17,
+      "change": -1.43,
+      "changePercent": -2.21
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "price": 404.12,
-      "change": 5.74,
-      "changePercent": 1.44
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 95.96,
+      "change": -2.12,
+      "changePercent": -2.16
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp",
+      "price": 115.22,
+      "change": -2.49,
+      "changePercent": -2.12
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 477.39,
+      "change": -6.74,
+      "changePercent": -1.39
     }
   ],
-  "fearGreedIndex": 13,
+  "fearGreedIndex": 12,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 447.08,
-    "change": -0.33,
-    "changePercent": -0.07
+    "price": 447.05,
+    "change": -0.02,
+    "changePercent": -0.01
   },
   "sectors": [
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 0.35
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": 0.31
-    },
-    {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.28
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": 0.02
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": 0.0
+      "changePercent": 1.29
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "changePercent": -0.07
+      "changePercent": 0.25
     },
     {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": -0.13
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": -0.14
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": 0.18
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "changePercent": -0.21
+      "changePercent": 0.03
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": -0.06
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": -0.42
+      "changePercent": -0.08
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -0.13
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": -0.25
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": -0.62
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -0.7
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": -0.87
+      "changePercent": -0.85
     }
   ],
   "economicCalendar": [
@@ -241,6 +241,13 @@
       "event": "Non-Farm Payrolls",
       "importance": "high",
       "description": "Monthly jobs report - employment and wage data"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "08:30 ET",
+      "event": "CPI Inflation Data",
+      "importance": "high",
+      "description": "Consumer Price Index - key inflation measure"
     }
   ],
   "marketIndicators": [
