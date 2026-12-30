@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-29T20:36:17.613206+00:00",
+  "lastUpdated": "2026-12-30T20:01:08.372647+00:00",
   "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 19:53:33 GMT",
-      "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike."
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 16:12:12 GMT",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-      "title": "US strike on Havana in maps and images",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 13:34:52 GMT",
-      "summary": "Satellite images showed at least one building had been almost entirely destroyed."
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT",
+      "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
     },
     {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 17:46:28 GMT",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out. "
     },
     {
-      "title": "One dead and five injured after California Sikh temple shooting",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 14:27:41 GMT",
-      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 16:27:31 GMT",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\". "
     },
     {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 17:54:00 GMT",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 18:02:06 GMT",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
     }
   ],
   "cryptoAssets": [
@@ -43,195 +43,195 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47894,
-      "change24h": -1.41237,
-      "marketCap": 963847335955,
+      "price": 48349,
+      "change24h": 1.15385,
+      "marketCap": 972985378008,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1533.2,
-      "change24h": -1.1249,
-      "marketCap": 187581918488,
+      "price": 1558.75,
+      "change24h": 1.87385,
+      "marketCap": 190712679074,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 19:07:10 +0000",
-      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations."
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 19:38:27 +0000",
+      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
     },
     {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 17:41:49 +0000",
-      "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order."
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 19:09:45 +0000",
+      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
     },
     {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 16:52:31 +0000",
-      "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher."
+      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 18:25:50 +0000",
+      "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
     },
     {
-      "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features."
+      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 16:21:32 +0000",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
     },
     {
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 13:46:45 +0000",
-      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin."
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
     }
   ],
   "aiNews": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "publishedAt": "Wed, 30 Dec 2026 15:27:00 +0000",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publishedAt": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
     {
       "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "publishedAt": "Tue, 29 Dec 2026 15:45:00 +0000",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place"
-    },
-    {
-      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "publishedAt": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "publishedAt": "Mon, 28 Dec 2026 20:33:01 +0000",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
     }
   ],
   "techMovers": [
     {
-      "ticker": "UBER",
-      "name": "Uber Technologies",
-      "price": 59.08,
-      "change": -1.78,
-      "changePercent": -2.93
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix Inc",
-      "price": 63.17,
-      "change": -1.43,
-      "changePercent": -2.21
-    },
-    {
       "ticker": "COIN",
       "name": "Coinbase",
-      "price": 95.96,
-      "change": -2.12,
-      "changePercent": -2.16
+      "price": 92.93,
+      "change": -3.47,
+      "changePercent": -3.6
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 135.96,
+      "change": -4.15,
+      "changePercent": -2.97
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "price": 700.9,
+      "change": -21.17,
+      "changePercent": -2.93
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 115.22,
-      "change": -2.49,
-      "changePercent": -2.12
+      "price": 112.57,
+      "change": -2.69,
+      "changePercent": -2.33
     },
     {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 477.39,
-      "change": -6.74,
-      "changePercent": -1.39
+      "ticker": "CRM",
+      "name": "Salesforce Inc",
+      "price": 153.24,
+      "change": -3.04,
+      "changePercent": -1.95
     }
   ],
-  "fearGreedIndex": 12,
+  "fearGreedIndex": 10,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 447.05,
-    "change": -0.02,
-    "changePercent": -0.01
+    "price": 443.09,
+    "change": -3.8,
+    "changePercent": -0.85
   },
   "sectors": [
     {
-      "ticker": "XLE",
-      "name": "Energy",
-      "changePercent": 1.29
-    },
-    {
       "ticker": "XLV",
       "name": "Healthcare",
-      "changePercent": 0.25
+      "changePercent": -0.67
     },
     {
-      "ticker": "XLB",
-      "name": "Materials",
-      "changePercent": 0.18
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": 0.03
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": -0.06
+      "ticker": "XLE",
+      "name": "Energy",
+      "changePercent": -0.86
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "changePercent": -0.08
+      "changePercent": -0.87
     },
     {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "changePercent": -0.13
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -0.99
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": -0.25
+      "changePercent": -1.02
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "changePercent": -0.62
+      "changePercent": -1.08
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": -0.7
+      "changePercent": -1.08
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "changePercent": -1.1
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": -1.42
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "changePercent": -1.55
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": -0.85
+      "changePercent": -1.62
     }
   ],
   "economicCalendar": [
