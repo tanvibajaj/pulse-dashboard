@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-30T20:01:08.372647+00:00",
+  "lastUpdated": "2026-12-31T20:22:58.041196+00:00",
   "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 30 Dec 2026 16:12:12 GMT",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 31 Dec 2026 17:53:40 GMT",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT",
-      "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 30 Dec 2026 17:46:28 GMT",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out. "
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 31 Dec 2026 20:15:31 GMT",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
     },
     {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 30 Dec 2026 16:27:31 GMT",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\". "
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 31 Dec 2026 08:35:33 GMT",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
     },
     {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 30 Dec 2026 18:02:06 GMT",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     }
   ],
   "cryptoAssets": [
@@ -43,59 +43,73 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48349,
-      "change24h": 1.15385,
-      "marketCap": 972985378008,
+      "price": 49229,
+      "change24h": 1.77175,
+      "marketCap": 990695445638,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1558.75,
-      "change24h": 1.87385,
-      "marketCap": 190712679074,
+      "price": 1586.2,
+      "change24h": 1.39046,
+      "marketCap": 194076080415,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 19:38:27 +0000",
-      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 18:00:00 +0000",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.\n"
     },
     {
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 19:09:45 +0000",
-      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 17:32:01 +0000",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year\u2019s last Wall Street trading session."
     },
     {
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 18:25:50 +0000",
-      "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 16:59:29 +0000",
+      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
     },
     {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 16:21:32 +0000",
-      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 14:10:18 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 15:59:01 +0000",
-      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 12:40:29 +0000",
+      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks."
     }
   ],
   "aiNews": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "source": "TechCrunch",
@@ -116,122 +130,108 @@
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "publishedAt": "Tue, 29 Dec 2026 20:15:00 +0000",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
-    },
-    {
-      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "publishedAt": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
     }
   ],
   "techMovers": [
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 92.93,
-      "change": -3.47,
-      "changePercent": -3.6
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 135.96,
-      "change": -4.15,
-      "changePercent": -2.97
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "price": 700.9,
-      "change": -21.17,
-      "changePercent": -2.93
-    },
-    {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 112.57,
-      "change": -2.69,
-      "changePercent": -2.33
+      "price": 110.86,
+      "change": -2.56,
+      "changePercent": -2.26
     },
     {
-      "ticker": "CRM",
-      "name": "Salesforce Inc",
-      "price": 153.24,
-      "change": -3.04,
-      "changePercent": -1.95
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "price": 313.14,
+      "change": 6.25,
+      "changePercent": 2.04
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 466.49,
+      "change": -6.56,
+      "changePercent": -1.39
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 94.46,
+      "change": 1.15,
+      "changePercent": 1.24
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "price": 388.87,
+      "change": -4.82,
+      "changePercent": -1.22
     }
   ],
-  "fearGreedIndex": 10,
+  "fearGreedIndex": 19,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 443.09,
-    "change": -3.8,
-    "changePercent": -0.85
+    "price": 435.18,
+    "change": -7.93,
+    "changePercent": -1.79
   },
   "sectors": [
     {
-      "ticker": "XLV",
-      "name": "Healthcare",
-      "changePercent": -0.67
-    },
-    {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": -0.86
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": -0.87
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": -0.99
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "changePercent": -1.02
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": -1.08
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "changePercent": -1.08
+      "changePercent": 0.09
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": -1.1
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "changePercent": -1.42
+      "changePercent": -0.32
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "changePercent": -1.55
+      "changePercent": -0.36
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": -1.62
+      "changePercent": -0.6
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.63
+    },
+    {
+      "ticker": "XLV",
+      "name": "Healthcare",
+      "changePercent": -0.7
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -0.87
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "changePercent": -0.92
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": -1.19
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "changePercent": -1.32
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "changePercent": -1.48
     }
   ],
   "economicCalendar": [
