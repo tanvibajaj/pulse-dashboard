@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-31T20:22:58.041196+00:00",
+  "lastUpdated": "2027-01-01T20:39:06.719207+00:00",
   "marketStatus": "After Hours",
   "globalNews": [
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 17:53:40 GMT",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 17:37:50 GMT",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "title": "Inside Havana shipyard targeted by US strikes",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 12:33:17 GMT",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 17:12:38 GMT",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 20:15:31 GMT",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 08:35:33 GMT",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 20:09:27 GMT",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 15:21:46 GMT",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
     }
   ],
   "cryptoAssets": [
@@ -43,59 +43,66 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49229,
-      "change24h": 1.77175,
-      "marketCap": 990695445638,
+      "price": 48913,
+      "change24h": -0.70462,
+      "marketCap": 984346540356,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1586.2,
-      "change24h": 1.39046,
-      "marketCap": 194076080415,
+      "price": 1606.8,
+      "change24h": 1.24505,
+      "marketCap": 196600927278,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
+      "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 31 Dec 2026 18:00:00 +0000",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.\n"
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 01 Jan 2027 17:13:39 +0000",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry\u2019s most optimistic forecasts."
     },
     {
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 31 Dec 2026 17:32:01 +0000",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year\u2019s last Wall Street trading session."
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 01 Jan 2027 16:14:13 +0000",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
     },
     {
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 31 Dec 2026 16:59:29 +0000",
-      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 01 Jan 2027 13:33:03 +0000",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 31 Dec 2026 14:10:18 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 13:31:03 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 31 Dec 2026 12:40:29 +0000",
-      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks."
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 01 Jan 2027 12:20:41 +0000",
+      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
     }
   ],
   "aiNews": [
+    {
+      "title": "How to regain control of your feed if you\u2019re sticking with social media",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you"
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "source": "TechCrunch",
@@ -123,131 +130,124 @@
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "publishedAt": "Tue, 29 Dec 2026 23:23:56 +0000",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
     }
   ],
   "techMovers": [
     {
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "price": 110.86,
-      "change": -2.56,
-      "changePercent": -2.26
+      "price": 111.04,
+      "change": -2.38,
+      "changePercent": -2.1
     },
     {
       "ticker": "SNOW",
       "name": "Snowflake Inc",
-      "price": 313.14,
-      "change": 6.25,
-      "changePercent": 2.04
-    },
-    {
-      "ticker": "AMD",
-      "name": "AMD Inc",
-      "price": 466.49,
-      "change": -6.56,
-      "changePercent": -1.39
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 94.46,
-      "change": 1.15,
-      "changePercent": 1.24
+      "price": 312.8,
+      "change": 5.91,
+      "changePercent": 1.93
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc",
-      "price": 388.87,
-      "change": -4.82,
-      "changePercent": -1.22
+      "price": 386.85,
+      "change": -6.84,
+      "changePercent": -1.74
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD Inc",
+      "price": 466.37,
+      "change": -6.68,
+      "changePercent": -1.41
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 134.85,
+      "change": -1.82,
+      "changePercent": -1.33
     }
   ],
   "fearGreedIndex": 19,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
-    "price": 435.18,
-    "change": -7.93,
-    "changePercent": -1.79
+    "price": 434.24,
+    "change": -8.87,
+    "changePercent": -2.0
   },
   "sectors": [
     {
       "ticker": "XLE",
       "name": "Energy",
-      "changePercent": 0.09
+      "changePercent": 0.11
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "changePercent": -0.32
+      "changePercent": -0.25
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "changePercent": -0.36
+      "changePercent": -0.43
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "changePercent": -0.6
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "changePercent": -0.63
+      "changePercent": -0.51
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "changePercent": -0.7
+      "changePercent": -0.58
     },
     {
-      "ticker": "XLF",
-      "name": "Financials",
-      "changePercent": -0.87
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "changePercent": -0.72
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "changePercent": -0.92
+      "changePercent": -0.88
     },
     {
-      "ticker": "XLK",
-      "name": "Technology",
-      "changePercent": -1.19
+      "ticker": "XLF",
+      "name": "Financials",
+      "changePercent": -0.96
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "changePercent": -1.32
+      "changePercent": -1.33
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "changePercent": -1.37
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "changePercent": -1.48
+      "changePercent": -1.49
     }
   ],
   "economicCalendar": [
-    {
-      "date": "2027-01-08",
-      "time": "08:30 ET",
-      "event": "Non-Farm Payrolls",
-      "importance": "high",
-      "description": "Monthly jobs report - employment and wage data"
-    },
     {
       "date": "2027-01-12",
       "time": "08:30 ET",
       "event": "CPI Inflation Data",
       "importance": "high",
       "description": "Consumer Price Index - key inflation measure"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "08:30 ET",
+      "event": "Retail Sales",
+      "importance": "medium",
+      "description": "Monthly consumer spending data"
     }
   ],
   "marketIndicators": [
