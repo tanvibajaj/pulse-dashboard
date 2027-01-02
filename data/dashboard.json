@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2027-01-01T20:39:06.719207+00:00",
-  "marketStatus": "After Hours",
+  "lastUpdated": "2027-01-02T18:50:20.730375+00:00",
+  "marketStatus": "Closed",
   "globalNews": [
     {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 17:37:50 GMT",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 17:56:26 GMT",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?"
     },
     {
-      "title": "Inside Havana shipyard targeted by US strikes",
+      "title": "What we know about US and Israel's latest strikes on Iran",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 17:12:38 GMT",
-      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 17:48:09 GMT",
+      "summary": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons."
     },
     {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 18:18:02 GMT",
-      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 15:20:32 GMT",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
     },
     {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 20:09:27 GMT",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 21:48:47 GMT",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history. "
     },
     {
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 15:21:46 GMT",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 06:01:22 GMT",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
     }
   ],
   "cryptoAssets": [
@@ -43,59 +43,66 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48913,
-      "change24h": -0.70462,
-      "marketCap": 984346540356,
+      "price": 47394,
+      "change24h": -3.35466,
+      "marketCap": 953773809589,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1606.8,
-      "change24h": 1.24505,
-      "marketCap": 196600927278,
+      "price": 1508.8,
+      "change24h": -6.55505,
+      "marketCap": 184614669070,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     }
   ],
   "cryptoNews": [
     {
-      "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+      "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 01 Jan 2027 17:13:39 +0000",
-      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry\u2019s most optimistic forecasts."
-    },
-    {
-      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 01 Jan 2027 16:14:13 +0000",
-      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
-    },
-    {
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 01 Jan 2027 13:33:03 +0000",
-      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%."
+      "url": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 02 Jan 2027 18:00:00 +0000",
+      "summary": "Trading and stablecoin payments are emerging as practical uses for AI and crypto, but wider adoption will depend on demand, security and accountability."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 01 Jan 2027 13:31:03 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 13:53:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 01 Jan 2027 12:20:41 +0000",
-      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
+      "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 02 Jan 2027 13:38:00 +0000",
+      "summary": "Washington\u2019s attorney general said the ruling shows that Kalshi must take Washington\u2019s laws seriously."
+    },
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 02 Jan 2027 08:51:00 +0000",
+      "summary": "Security firm said Coinbase\u2019s Christmas Day hack was December\u2019s biggest case at about $80 million, though the company put the loss higher."
+    },
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 02 Jan 2027 07:31:00 +0000",
+      "summary": "The proposed framework combines safety duties with support for AI development."
     }
   ],
   "aiNews": [
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "publishedAt": "Sat, 02 Jan 2027 18:12:30 +0000",
+      "summary": "Oops."
+    },
     {
       "title": "How to regain control of your feed if you\u2019re sticking with social media",
       "source": "TechCrunch",
@@ -123,13 +130,6 @@
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "publishedAt": "Wed, 30 Dec 2026 15:27:00 +0000",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "publishedAt": "Wed, 30 Dec 2026 00:02:26 +0000",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
     }
   ],
   "techMovers": [
@@ -169,7 +169,7 @@
       "changePercent": -1.33
     }
   ],
-  "fearGreedIndex": 19,
+  "fearGreedIndex": 12,
   "visaStock": {
     "ticker": "V",
     "name": "Visa Inc",
